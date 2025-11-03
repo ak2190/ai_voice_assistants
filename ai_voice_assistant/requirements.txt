@@ -7,4 +7,4 @@ python-dotenv
 pyaudio
 soundfile
 SpeechRecognition
-SpeechRecognition[whisper-local]
+SpeechRecognition[local-whisper]

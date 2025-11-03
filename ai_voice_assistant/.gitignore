@@ -1,2 +1,4 @@
 .env
 /.venv
+/node_modules
+/vosk-model-small-en-us-0.15

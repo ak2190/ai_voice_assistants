@@ -1,7 +1,7 @@
 import base64
 from threading import Lock, Thread
 import time
-import numpy  # Fügen Sie diesen Import hinzu
+import numpy  
 import cv2
 import openai
 from PIL import ImageGrab
@@ -134,14 +134,14 @@ class Assistant:
 
 desktop_screenshot = DesktopScreenshot().start()
 
-model = ChatOpenAI(model="gpt-4o")
+model = ChatOpenAI(model="gpt-4o-mini")
 
 assistant = Assistant(model)
 
 
 def audio_callback(recognizer, audio):
     try:
-        prompt = recognizer.recognize_whisper(audio, model="base", language="german")
+        prompt = recognizer.recognize_whisper(audio, model="base", language="english")
         assistant.answer(prompt, desktop_screenshot.read(encode=True))
     except UnknownValueError:
         print("There was an error processing the audio.")

@@ -1,0 +1,13 @@
+opencv-python
+langchain
+langchain-openai
+langchain-community
+python-dotenv
+pyaudio
+SpeechRecognition
+pillow
+numpy
+pyttsx3
+TTS
+vosk
+streamlit

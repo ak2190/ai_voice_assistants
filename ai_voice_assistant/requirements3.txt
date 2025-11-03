@@ -1,0 +1,22 @@
+# --- Core utilities ---
+opencv-python
+numpy
+pillow
+python-dotenv
+
+# --- LangChain (optional: only if you still use ChatOpenAI) ---
+langchain
+langchain-openai
+langchain-community
+
+# --- Audio / Speech ---
+pyaudio
+SpeechRecognition
+vosk  # Offline speech-to-text (ASR)
+
+# --- Text-to-Speech ---
+TTS  # Coqui TTS (neural voice synthesis)
+pyttsx3  # Lightweight fallback TTS
+
+# --- UI (optional for your Streamlit front-end) ---
+streamlit

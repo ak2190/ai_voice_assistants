@@ -7,6 +7,7 @@ python-dotenv
 pyaudio
 soundfile
 SpeechRecognition
-git+https://github.com/openai/whisper.git
+openai
 pillow
 numpy
+streamlit
